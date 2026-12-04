@@ -68,6 +68,8 @@ The comparison uses the repository snapshot at commit [`ee5dc0e5529c7775bfaeabb2
 
 The earlier theorem states that the optimal stored log dimension agrees, up to an error-dependent constant, with the logarithm of the maximum number of eigenvalues inside a width-$`t^{-1/2}`$ interval. Its single-generator Schur-channel argument does not apply directly to the two noncommuting operators here. Conversely, this project does not inherit that theorem's matching converse or its constant-qubit optimality guarantee.
 
+For unknown binary classes at fixed time, the joint calibration proof conditions on the pair of single-spin endpoint rotations. Averaging the independent class labels at fixed rotations gives a product of one-spin dephasing channels up to a unitary output rotation. This reduction makes the Schur comparison applicable to the calibration converse. The proof and exact six-spin calibration costs are maintained in [Quantum-Memory-Calibration](https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/main/science/binary_collective_memory.md). The [local comparison](../science/binary_calibration.md) relates that result to supplied-profile storage.
+
 ## 4. Coding and circuit ingredients used directly
 
 The outer codes and their decoding algorithms are existing constructions:

@@ -11,6 +11,7 @@ The main result is uniform over every bounded coefficient list in the stated mod
 | What channel, resources, and error criterion are being studied? | [Noise model and operational task](model.md) |
 | How can an extensive state survive for a quadratic interval? | [Finite-size storage theorem and complete proof](storage_theorem.md) |
 | Why is there no exact noiseless subsystem for distinct couplings? | [Interaction algebra and finite-size mixing](symmetry.md) |
+| What changes when only two coupling values are possible and their site assignments are unknown? | [Binary profiles and calibration](binary_calibration.md) |
 | What does a practical endpoint claim need to count? | [Calibration, code construction, and endpoint resources](resources.md) |
 | What changes when field amplitudes or directions have several parameters? | [Coupling geometry](coupling_geometry.md) |
 | Which constants and reductions can be checked explicitly? | [Examples and verification](examples.md) |

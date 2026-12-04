@@ -378,6 +378,8 @@ Dependencies below identify earlier milestones needed for each conceptual step. 
 
 **Source pointers:** **Anchor:** N&C Sections 2.1.9 and 8.4.1 provide commutators and master-equation foundations. **Project:** [The complete symmetry argument](../science/symmetry.md), and [the interpretation of the limits](../science/interpretation.md#exact-symmetry-and-finite-time-storage-are-different-statements). **Research attribution:** [Knill–Laflamme–Viola's interaction-algebra framework](https://arxiv.org/abs/quant-ph/9908066).
 
+**Binary-profile application:** The [Watrous bridge](binary_calibration_bridge.md#learning-checkpoints) compares exact spin multiplicities with common endpoint recovery. Test which operations a single decoder must correct when two coupling assignments share a message.
+
 ### M26 — Which rate/time guarantees have polynomial endpoints?
 
 **Phase:** Narrative/innovation.
@@ -405,6 +407,8 @@ Dependencies below identify earlier milestones needed for each conceptual step. 
 **Conceptual connection:** A theorem about a known channel becomes a finite-data protocol only when calibration, addressing, retained records, and implementation error are charged separately.
 
 **Source pointers:** **Anchor:** N&C Sections 8.2, 9.3, and 10.5.8. **Project:** [Certified grouping](../science/resources.md#2-exact-grouping-from-certified-finite-data), [endpoint accounting](../science/resources.md#4-endpoint-circuit-and-classical-computation-accounting), and [composable boundary errors](../science/resources.md#5-a-composable-endpoint-error-budget).
+
+**Binary-profile application:** Use the [calibration checkpoints](binary_calibration_bridge.md#learning-checkpoints) to distinguish a hard message count from conditional mutual information and compare exact finite message costs with the leading rate.
 
 ### M28 — Coefficient geometry beyond a shared scalar profile
 

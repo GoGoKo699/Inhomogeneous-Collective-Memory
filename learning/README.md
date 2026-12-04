@@ -16,6 +16,10 @@ The shared map contains **30 milestones**, with **12 background/preliminary mile
 
 The **single educational anchor** is Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information*, **10th Anniversary Edition**. Its channel, fidelity and error-correction foundations support the project. The [bridge](anchor_bridge.md) identifies precisely where the singlet, semigroup, reference-uniform and correlated-error arguments are supplied locally.
 
+## Binary calibration
+
+For the joint binary-profile theorem, the [Watrous bridge and checkpoints](binary_calibration_bridge.md) connect the same two-generator model to calibration accounting, spin multiplicities, and the six-spin recovery.
+
 ## A complete small memory
 
 The tutorial's worked example uses twenty spins with supplied couplings $`g_j=1+j/20`$ and noise rates $`\gamma_x=\gamma_z=1`$. Five four-spin singlet blocks each carry one inner logical qubit. An outer $`[[5,1,3]]`$ code then stores one final logical qubit, giving rate $`1/20`$, with **ten retained classical Pauli-key bits**.

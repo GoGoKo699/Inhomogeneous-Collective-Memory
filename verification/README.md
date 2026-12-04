@@ -53,3 +53,7 @@ Analytic examples, conventions, and the independent-noise ceiling are developed 
 ## GitHub mathematical rendering
 
 The separate [hosted mathematics collector](github_math/references/hosted-rendering.md) checks actual commit-pinned GitHub pages at two viewport widths. It compares every inventoried expression with captured mathematical structure and saves screenshots for visual review. The pull-request workflow runs with read-only repository permissions. This presentation check is separate from the scientific assertions and finite-matrix evidence above.
+
+## Binary calibration
+
+The [joint verifiers in Quantum-Memory-Calibration](https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/main/verification/README.md#binary-collective-memory-checks) check the different four-spin dimensions, the shared six-spin recovery, and exact rational certificates for the full six-spin message bound. The [scientific comparison](../science/binary_calibration.md) gives the benchmark and scope of those checks.

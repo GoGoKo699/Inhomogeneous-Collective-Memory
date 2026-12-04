@@ -6,6 +6,12 @@ The result is an achievable size–rate–time law for a specified common-field 
 
 [Scientific overview](science/README.md) · [Learning route](learning/README.md) · [Exact theorem and proof](science/storage_theorem.md) · [Resources](science/resources.md) · [Reproduce the checks](verification/README.md) · [Related work](references/related_work.md)
 
+## When the coupling classes are unknown
+
+At a fixed positive storage time, two unknown positive coupling values give the same asymptotic calibration–storage frontier with X/Z noise as with Z-only noise. A budget of $`b`$ calibration bits per spin supports rate $`\min\{b,1\}`$ at vanishing error. The finite-size cost can differ. For four spins with couplings $`(1,1,\sqrt2,\sqrt2)`$, the largest exact recoverable dimension is four for Z-only and one for X/Z. For two balanced six-spin profiles differing by one swap, a common recovery preserves one logical qubit with one shared message. Preserving two exact qubits requires distinguishing the profiles for X/Z, while Z-only needs a constant message.
+
+[Binary-class consequences and resources](science/binary_calibration.md) · [Quantum-Memory-Calibration](https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/main/science/binary_collective_memory.md) · [Quantum-Spectral-Memory](https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/main/science/spectral_law.md)
+
 ## Store and recover a quantum register
 
 1. **Prepare and encode.** Use the [certified coupling list](science/resources.md#2-exact-grouping-from-certified-finite-data) to group addressed spins with nearby couplings into complete blocks. Generate the fixed-rate Tanner code's CSS checks and Clifford encoder by [classical preprocessing](science/resources.md#4-endpoint-circuit-and-classical-computation-accounting). With fresh padding, apply the outer encoder to the unknown input. Sample one independent uniform Pauli per inner logical position and keep the classical key. Apply those Paulis, then use the known block unitaries to encode into the selected spin-zero subspaces.

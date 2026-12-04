@@ -1,6 +1,6 @@
 # Binary coupling classes and calibration
 
-The [supplied-profile theorem](storage_theorem.md) groups nearby couplings and corrects residual errors at the endpoint. A binary profile gives a different resource question. Each coupling is one of two known positive values $`a_0<a_1`$, and the encoder and decoder know the site assignments only through a classical message supplied before the payload. At fixed $`t>0`$ the spins evolve under the [same collective X/Z generator](model.md). The Z-only comparison keeps $`t`$ and $`\gamma_z`$ fixed and sets $`\gamma_x=0`$.
+The [supplied-profile theorem](storage_theorem.md) groups nearby couplings and corrects residual errors at the endpoint. A binary profile gives a different resource question. Each coupling is one of two known positive values $`a_0\lt a_1`$, and the encoder and decoder know the site assignments only through a classical message supplied before the payload. At fixed $`t>0`$ the spins evolve under the [same collective X/Z generator](model.md). The Z-only comparison keeps $`t`$ and $`\gamma_z`$ fixed and sets $`\gamma_x=0`$.
 
 ## From coupling classes to exact storage
 
